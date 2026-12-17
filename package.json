@@ -30,5 +30,13 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit"
+  },
+  "overrides": {
+    "tar": "^8.0.2",
+    "cross-spawn": "^7.1.1",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.13",
+    "semver": "^7.8.6",
+    "ws": "^8.23.3"
   }
 }
